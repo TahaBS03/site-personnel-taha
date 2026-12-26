@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accueil — Taha Ben Salah</title>
+  <meta name="description" content="Site personnel de Taha Ben Salah, étudiant en cycle d'ingénieur en informatique à l'IIT Sfax.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="lien-saut" href="#contenu">Aller au contenu</a>
+
+  <header class="en-tete">
+    <div class="conteneur">
+      <div class="en-tete-haut">
+        <a class="signature" href="index.html">Taha <span>Ben Salah</span></a>
+        <span class="mention-cours">Programmation Web I · IIT Sfax</span>
+        <button class="bouton-menu" type="button" aria-expanded="false" aria-controls="menu-principal">Menu</button>
+      </div>
+      <nav class="menu" id="menu-principal" aria-label="Menu principal">
+        <ul>
+          <li><a href="index.html" aria-current="page">Accueil</a></li>
+          <li><a href="parcours.html">Parcours</a></li>
+          <li><a href="competences.html">Compétences</a></li>
+          <li><a href="stages.html">Stages</a></li>
+          <li><a href="evenements.html">Événements</a></li>
+          <li><a href="matieres.html">Matières &amp; TP</a></li>
+          <li><a href="passions.html">Passions</a></li>
+          <li><a href="quiz.html">Quiz</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="temoignage.html">Témoignage</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu" class="conteneur">
+    <div class="grille-accueil">
+      <section aria-labelledby="titre-accueil">
+        <span class="sous-titre">Sfax, Tunisie</span>
+        <h1 id="titre-accueil">Taha <span class="accent">Ben Salah</span></h1>
+        <hr class="separateur">
+        <p><strong>1ère année du cycle d'ingénieur en informatique — IIT (en cours).</strong></p>
+        <p>
+          J'ai obtenu ma Licence en Informatique, spécialité Génie Logiciel et Systèmes d'Information,
+          à l'IIT Sfax (2023–2026). Je m'intéresse au développement web, aux bases de données et
+          à la création d'applications concrètes, du besoin du client jusqu'à l'interface.
+        </p>
+        <p>
+          Lors d'un stage d'un mois chez Best Solution en août 2024, j'ai participé à la réalisation
+          d'un gestionnaire de rendez-vous pour un barber shop avec Laravel. En parallèle, j'apprends
+          et je pratique en construisant de petits projets, notamment des jeux 2D avec Unity et C#.
+        </p>
+        <p>
+          Ce site est réalisé en HTML, CSS et JavaScript dans le cadre du cours de
+          <em>Programmation Web I</em> à l'IIT Sfax.
+        </p>
+        <p><a class="bouton" href="contact.html">Me contacter</a></p>
+      </section>
+
+      <aside aria-label="Portrait et liens">
+        <div class="portrait portrait-photo">
+          <img src="images/taha-profile.jpg" alt="Portrait de Taha Ben Salah">
+        </div>
+
+        <article class="encadré encadré-apres-portrait">
+          <span class="étiquette">Liens</span>
+          <h3>Retrouvez-moi</h3>
+          <ul class="liste-liens">
+            <li><a href="mailto:tahabensalah4@gmail.com">tahabensalah4@gmail.com</a></li>
+            <li><a href="https://www.linkedin.com/in/taha-ben-salah-561232260/" target="_blank" rel="noopener noreferrer">Profil LinkedIn</a></li>
+          </ul>
+          <p class="note sans-marge-basse">Le numéro de téléphone n'est pas publié sur ce site.</p>
+        </article>
+      </aside>
+    </div>
+
+    <section class="suite" aria-labelledby="titre-explorer">
+      <span class="sous-titre">Explorer le site</span>
+      <h2 id="titre-explorer">Par où commencer ?</h2>
+      <div class="cartes">
+        <article class="encadré">
+          <h3><a href="parcours.html">Parcours académique</a></h3>
+          <p>Du Baccalauréat Sciences Techniques à la Licence, puis le cycle d'ingénieur en cours.</p>
+        </article>
+        <article class="encadré">
+          <h3><a href="competences.html">Compétences</a></h3>
+          <p>Langages, frameworks, bases de données, outils et langues parlées.</p>
+        </article>
+        <article class="encadré">
+          <h3><a href="stages.html">Stages et expériences</a></h3>
+          <p>Le stage chez Best Solution et le travail d'autoformation en Laravel.</p>
+        </article>
+        <article class="encadré">
+          <h3><a href="quiz.html">Quiz web</a></h3>
+          <p>Douze questions pour tester ses connaissances en développement web, avec correction.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="conteneur pied-contenu">
+      <p>Taha Ben Salah · Site personnel — Projet de Programmation Web I, IIT Sfax</p>
+      <p><a href="mailto:tahabensalah4@gmail.com">tahabensalah4@gmail.com</a> · <a href="https://www.linkedin.com/in/taha-ben-salah-561232260/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

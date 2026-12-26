@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz de développement web — Taha Ben Salah</title>
+  <meta name="description" content="Quiz de 12 questions sur HTML, CSS, JavaScript, SQL et Laravel, avec score et correction.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="lien-saut" href="#contenu">Aller au contenu</a>
+
+  <header class="en-tete">
+    <div class="conteneur">
+      <div class="en-tete-haut">
+        <a class="signature" href="index.html">Taha <span>Ben Salah</span></a>
+        <span class="mention-cours">Programmation Web I · IIT Sfax</span>
+        <button class="bouton-menu" type="button" aria-expanded="false" aria-controls="menu-principal">Menu</button>
+      </div>
+      <nav class="menu" id="menu-principal" aria-label="Menu principal">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="parcours.html">Parcours</a></li>
+          <li><a href="competences.html">Compétences</a></li>
+          <li><a href="stages.html">Stages</a></li>
+          <li><a href="evenements.html">Événements</a></li>
+          <li><a href="matieres.html">Matières &amp; TP</a></li>
+          <li><a href="passions.html">Passions</a></li>
+          <li><a href="quiz.html" aria-current="page">Quiz</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="temoignage.html">Témoignage</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu" class="conteneur">
+    <div class="grille-asym">
+      <div class="colonne-titre">
+        <span class="sous-titre">Page 08</span>
+        <h1>Quiz <span class="accent">web</span></h1>
+        <hr class="separateur">
+        <p class="texte-doux">12 questions sur les bases du développement web, corrigées directement dans le navigateur.</p>
+        <p>Répondez à toutes les questions puis cliquez sur « Voir mon score ». Le calcul et la correction sont faits en JavaScript, sans envoyer de données à un serveur.</p>
+      </div>
+
+      <section aria-labelledby="titre-quiz">
+        <h2 id="titre-quiz">Questions</h2>
+        <article>
+        <form id="formulaire-quiz" novalidate>
+          <div class="quiz-question">
+            <fieldset>
+              <legend>1. Quelle balise HTML délimite le contenu principal d'une page ?</legend>
+              <label><input type="radio" name="q1" value="a"> &lt;main&gt;</label>
+              <label><input type="radio" name="q1" value="b"> &lt;aside&gt;</label>
+              <label><input type="radio" name="q1" value="c"> &lt;header&gt;</label>
+            </fieldset>
+          </div>
+
+          <div class="quiz-question">
+            <fieldset>
+              <legend>2. Quel attribut HTML fournit un texte alternatif à une image ?</legend>
+              <label><input type="radio" name="q2" value="a"> title</label>
+              <label><input type="radio" name="q2" value="b"> alt</label>
+              <label><input type="radio" name="q2" value="c"> href</label>
+            </fieldset>
+          </div>
+
+          <div class="quiz-question">
+            <fieldset>
+              <legend>3. Quelle propriété CSS définit l'espace à l'intérieur d'un élément, autour de son contenu ?</legend>
+              <label><input type="radio" name="q3" value="a"> margin</label>
+              <label><input type="radio" name="q3" value="b"> border</label>
+              <label><input type="radio" name="q3" value="c"> padding</label>
+            </fieldset>
+          </div>
+
+          <div class="quiz-question">
+            <fieldset>
+              <legend>4. Quelle valeur de la propriété CSS « display » active une mise en page en grille (lignes et colonnes) ?</legend>
+              <label><input type="radio" name="q4" value="a"> grid</label>
+              <label><input type="radio" name="q4" value="b"> flex</label>
+              <label><input type="radio" name="q4" value="c"> none</label>
+            </fieldset>
+          </div>
+
+          <div class="quiz-question">
+            <fieldset>
+              <legend>5. Quelle fonction JavaScript affiche un message dans la console du navigateur ?</legend>
+              <label><input type="radio" name="q5" value="a"> print()</label>
+              <label><input type="radio" name="q5" value="b"> console.log()</label>
+              <label><input type="radio" name="q5" value="c"> write()</label>
+            </fieldset>
+          </div>
+
+          <div class="quiz-question">
+            <fieldset>
+              <legend>6. Quelle méthode JavaScript permet d'écouter un événement sur un élément ?</legend>
+              <label><input type="radio" name="q6" value="a"> addEventListener()</label>
+              <label><input type="radio" name="q6" value="b"> addEvent()</label>
+              <label><input type="radio" name="q6" value="c"> listenTo()</label>
+            </fieldset>
+          </div>
+
+          <div class="quiz-question">
+            <fieldset>
+              <legend>7. Quel événement se déclenche quand l'utilisateur valide un formulaire ?</legend>
+              <label><input type="radio" name="q7" value="a"> change</label>
+              <label><input type="radio" name="q7" value="b"> click</label>
+              <label><input type="radio" name="q7" value="c"> submit</label>
+            </fieldset>
+          </div>
+
+          <div class="quiz-question">
+            <fieldset>
+              <legend>8. À quoi sert « event.preventDefault() » dans un gestionnaire d'événement ?</legend>
+              <label><input type="radio" name="q8" value="a"> À empêcher l'action par défaut du navigateur</label>
+              <label><input type="radio" name="q8" value="b"> À supprimer l'élément ciblé</label>
+              <label><input type="radio" name="q8" value="c"> À arrêter le chargement de la page entière</label>
+            </fieldset>
+          </div>
+
+          <div class="quiz-question">
+            <fieldset>
+              <legend>9. Quelle instruction SQL sélectionne toutes les colonnes de la table « clients » ?</legend>
+              <label><input type="radio" name="q9" value="a"> GET * FROM clients;</label>
+              <label><input type="radio" name="q9" value="b"> SHOW ALL clients;</label>
+              <label><input type="radio" name="q9" value="c"> SELECT * FROM clients;</label>
+            </fieldset>
+          </div>
+
+          <div class="quiz-question">
+            <fieldset>
+              <legend>10. En SQL, quelle clause filtre les lignes selon une condition ?</legend>
+              <label><input type="radio" name="q10" value="a"> ORDER BY</label>
+              <label><input type="radio" name="q10" value="b"> WHERE</label>
+              <label><input type="radio" name="q10" value="c"> LIMIT</label>
+            </fieldset>
+          </div>
+
+          <div class="quiz-question">
+            <fieldset>
+              <legend>11. Dans l'URL « https://exemple.tn/page?id=5 », que représente « id=5 » ?</legend>
+              <label><input type="radio" name="q11" value="a"> Le protocole de la requête</label>
+              <label><input type="radio" name="q11" value="b"> Le nom du serveur</label>
+              <label><input type="radio" name="q11" value="c"> Un paramètre de la chaîne de requête</label>
+            </fieldset>
+          </div>
+
+          <div class="quiz-question">
+            <fieldset>
+              <legend>12. Dans Laravel, quel fichier contient généralement les routes web de l'application ?</legend>
+              <label><input type="radio" name="q12" value="a"> routes/web.php</label>
+              <label><input type="radio" name="q12" value="b"> config/routes.php</label>
+              <label><input type="radio" name="q12" value="c"> app/Routes.php</label>
+            </fieldset>
+          </div>
+
+          <p><button class="bouton" type="submit">Voir mon score</button></p>
+          <p id="message-quiz" class="note" role="alert" hidden></p>
+        </form>
+
+        <div id="resultat-quiz" class="quiz-resultat" aria-live="polite" hidden>
+          <h3 id="score-quiz"></h3>
+          <p>Correction détaillée :</p>
+          <div id="correction-quiz"></div>
+        </div>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="conteneur pied-contenu">
+      <p>Taha Ben Salah · Site personnel — Projet de Programmation Web I, IIT Sfax</p>
+      <p><a href="mailto:tahabensalah4@gmail.com">tahabensalah4@gmail.com</a> · <a href="https://www.linkedin.com/in/taha-ben-salah-561232260/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>
